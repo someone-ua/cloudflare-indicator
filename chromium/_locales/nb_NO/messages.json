@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Markerer Cloudflare som en upålitelig mellompart basert på HTTP-headere, IP-adresser, DNS og sertifikater når nettleseren støtter det."
+  },
+  "currentTab": {
+    "message": "Gjeldende fane"
+  },
+  "checking": {
+    "message": "Kontrollerer…"
+  },
+  "waitingResults": {
+    "message": "Venter på resultater fra tilgjengelige kontroller."
+  },
+  "warningTitle": {
+    "message": "Tilkoblingen regnes som usikker"
+  },
+  "warningBody": {
+    "message": "Utvidelsen bruker den valgte trusselmodellen: Cloudflare regnes som en kompromittert mellompart. Fordi Cloudflare avslutter nettstedets TLS, er forbindelsen ikke ende-til-ende mellom deg og opprinnelsen."
+  },
+  "warningAdvice": {
+    "message": "Anta at overførte data er tilgjengelige for Cloudflare. Hvis dette er uakseptabelt, ikke bruk nettstedet."
+  },
+  "warningModel": {
+    "message": "Dette er den valgte trusselmodellen, ikke en teknisk bekreftelse på at en bestemt server er kompromittert."
+  },
+  "checksTitle": {
+    "message": "Kontrollresultater"
+  },
+  "evidenceTitle": {
+    "message": "Oppdagede indikatorer"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA- og NS-poster hentes via Google DNS-over-HTTPS; svaret kan avvike fra nettleserens DNS. Hovedforbindelsens IP oppgis av nettleseren. Et negativt resultat garanterer ikke at Cloudflare mangler."
+  },
+  "certificateLimitation": {
+    "message": "Firefox viser sertifikatet for den faktiske TLS-forbindelsen. I Chromium avhenger securityInfo-støtte av nettleserens implementering; andre kontroller fortsetter hvis den mangler. Bare eksplisitte Cloudflare-nevnelser i Subject/Issuer samsvares: en ekstern sertifiseringsmyndighet betyr ikke at Cloudflare mangler."
+  },
+  "checkHeaders": {
+    "message": "HTTP-headere"
+  },
+  "checkConnection": {
+    "message": "Hovedforbindelsens IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA og NS"
+  },
+  "checkCertificate": {
+    "message": "TLS-sertifikat"
+  },
+  "statusPending": {
+    "message": "Kontrollerer"
+  },
+  "statusNotDetected": {
+    "message": "Ikke oppdaget"
+  },
+  "statusUnavailable": {
+    "message": "Ingen data"
+  },
+  "statusUnsupported": {
+    "message": "Ikke tilgjengelig"
+  },
+  "statusNotApplicable": {
+    "message": "Ikke relevant"
+  },
+  "insecureStatus": {
+    "message": "Usikker tilkobling"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare oppdaget — ifølge den valgte trusselmodellen regnes mellomparten som kompromittert."
+  },
+  "noCloudflareStatus": {
+    "message": "Ingen Cloudflare-indikatorer oppdaget"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Ingen av de tilgjengelige kontrollene ga et treff."
+  },
+  "noDataStatus": {
+    "message": "Ingen data"
+  },
+  "noDataStatusDetail": {
+    "message": "Last inn en vanlig HTTP(S)-side på nytt for å utføre kontrollen."
+  },
+  "updated": {
+    "message": "Oppdatert: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Usikker tilkobling: Cloudflare oppdaget"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Ingen Cloudflare-indikatorer oppdaget"
+  },
+  "connectionEvidence": {
+    "message": "Hovedforbindelsens IP"
+  },
+  "headersFound": {
+    "message": "Karakteristiske headere funnet"
+  },
+  "headersNotFound": {
+    "message": "Ingen karakteristiske headere funnet"
+  },
+  "ipUnavailable": {
+    "message": "Nettleseren oppga ingen IP-adresse"
+  },
+  "dnsPending": {
+    "message": "Henter A/AAAA- og NS-poster via Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Kontrollerer sertifikatkeden"
+  },
+  "tlsNotUsed": {
+    "message": "TLS brukes ikke"
+  },
+  "securityInfoMissing": {
+    "message": "Nettleseren returnerte ikke securityInfo for denne forbindelsen"
+  },
+  "securityInfoRejected": {
+    "message": "Nettleseren avviste securityInfo: $1"
+  },
+  "chromium144Required": {
+    "message": "Chromium 144 eller nyere kreves for denne kontrollen"
+  },
+  "responseProcessingError": {
+    "message": "Feil ved behandling av svaret: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "Ingen A/AAAA- eller NS-poster returnert"
+  },
+  "tlsInfoMissing": {
+    "message": "Nettleseren returnerte ikke TLS-forbindelsesinformasjon"
+  },
+  "certificateChainMissing": {
+    "message": "Sertifikatkeden er utilgjengelig"
+  },
+  "tlsSubject": {
+    "message": "TLS-subject"
+  },
+  "tlsIssuer": {
+    "message": "TLS-issuer"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

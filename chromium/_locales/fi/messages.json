@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Merkitsee Cloudflaren epäluotettavaksi välittäjäksi HTTP-otsakkeiden, IP-osoitteiden, DNS:n ja varmenteiden perusteella, jos selain tukee sitä."
+  },
+  "currentTab": {
+    "message": "Nykyinen välilehti"
+  },
+  "checking": {
+    "message": "Tarkistetaan…"
+  },
+  "waitingResults": {
+    "message": "Odotetaan käytettävissä olevien tarkistusten tuloksia."
+  },
+  "warningTitle": {
+    "message": "Yhteys katsotaan epäturvalliseksi"
+  },
+  "warningBody": {
+    "message": "Laajennus käyttää valittua uhkamallia: Cloudflare katsotaan vaarantuneeksi välittäjäksi. Koska Cloudflare päättää sivuston TLS-yhteyden, yhteys ei ole päästä päähän käyttäjän ja alkuperän välillä."
+  },
+  "warningAdvice": {
+    "message": "Oleta, että Cloudflare voi käsitellä lähetettyjä tietoja. Jos tämä ei ole hyväksyttävää, älä käytä sivustoa."
+  },
+  "warningModel": {
+    "message": "Tämä on valittu uhkamalli, ei tekninen vahvistus tietyn palvelimen vaarantumisesta."
+  },
+  "checksTitle": {
+    "message": "Tarkistusten tulokset"
+  },
+  "evidenceTitle": {
+    "message": "Havaitut merkit"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA- ja NS-tietueet haetaan Google DNS-over-HTTPS -palvelun kautta; vastaus voi poiketa selaimen DNS:stä. Pääyhteyden IP-osoitteen tarjoaa selain. Negatiivinen tulos ei takaa Cloudflaren puuttumista."
+  },
+  "certificateLimitation": {
+    "message": "Firefox näyttää todellisen TLS-yhteyden varmenteen. Chromiumissa securityInfo-tuki riippuu selaimen toteutuksesta; muut tarkistukset jatkuvat, vaikka se puuttuisi. Vain Cloudflaren eksplisiittiset maininnat Subject/Issuer-kentissä täsmäytetään: ulkopuolinen varmentaja ei tarkoita Cloudflaren puuttumista."
+  },
+  "checkHeaders": {
+    "message": "HTTP-otsakkeet"
+  },
+  "checkConnection": {
+    "message": "Pääyhteyden IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA ja NS"
+  },
+  "checkCertificate": {
+    "message": "TLS-varmenne"
+  },
+  "statusPending": {
+    "message": "Tarkistetaan"
+  },
+  "statusNotDetected": {
+    "message": "Ei havaittu"
+  },
+  "statusUnavailable": {
+    "message": "Ei tietoja"
+  },
+  "statusUnsupported": {
+    "message": "Ei saatavilla"
+  },
+  "statusNotApplicable": {
+    "message": "Ei sovellu"
+  },
+  "insecureStatus": {
+    "message": "Epäturvallinen yhteys"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare havaittu — valitun uhkamallin mukaan välittäjä katsotaan vaarantuneeksi."
+  },
+  "noCloudflareStatus": {
+    "message": "Cloudflaren merkkejä ei havaittu"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Yksikään käytettävissä oleva tarkistus ei tuottanut osumaa."
+  },
+  "noDataStatus": {
+    "message": "Ei tietoja"
+  },
+  "noDataStatusDetail": {
+    "message": "Lataa tavallinen HTTP(S)-sivu uudelleen suorittaaksesi tarkistuksen."
+  },
+  "updated": {
+    "message": "Päivitetty: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Epäturvallinen yhteys: Cloudflare havaittu"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Cloudflaren merkkejä ei havaittu"
+  },
+  "connectionEvidence": {
+    "message": "Pääyhteyden IP"
+  },
+  "headersFound": {
+    "message": "Tyypilliset otsakkeet löytyivät"
+  },
+  "headersNotFound": {
+    "message": "Tyypillisiä otsakkeita ei löytynyt"
+  },
+  "ipUnavailable": {
+    "message": "Selain ei ilmoittanut IP-osoitetta"
+  },
+  "dnsPending": {
+    "message": "Haetaan A/AAAA- ja NS-tietueita Google DNS-over-HTTPS -palvelusta"
+  },
+  "certificatePending": {
+    "message": "Tarkistetaan varmenteen ketjua"
+  },
+  "tlsNotUsed": {
+    "message": "TLS ei ole käytössä"
+  },
+  "securityInfoMissing": {
+    "message": "Selain ei palauttanut securityInfo-tietoa tästä yhteydestä"
+  },
+  "securityInfoRejected": {
+    "message": "Selain hylkäsi securityInfo-tiedon: $1"
+  },
+  "chromium144Required": {
+    "message": "Tähän tarkistukseen vaaditaan Chromium 144 tai uudempi"
+  },
+  "responseProcessingError": {
+    "message": "Vastauksen käsittelyvirhe: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "A/AAAA- tai NS-tietueita ei palautettu"
+  },
+  "tlsInfoMissing": {
+    "message": "Selain ei palauttanut TLS-yhteyden tietoja"
+  },
+  "certificateChainMissing": {
+    "message": "Varmenneketju ei ole saatavilla"
+  },
+  "tlsSubject": {
+    "message": "TLS-subject"
+  },
+  "tlsIssuer": {
+    "message": "TLS-issuer"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

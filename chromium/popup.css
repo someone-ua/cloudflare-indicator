@@ -1,0 +1,148 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  width: 410px;
+  background: #111827;
+  color: #e5e7eb;
+}
+
+main {
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 3px;
+}
+
+h2 {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+p {
+  line-height: 1.45;
+  margin: 8px 0 0;
+}
+
+.hostname {
+  color: #9ca3af;
+  font-size: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.status {
+  border: 1px solid #4b5563;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.status.detected {
+  background: #450a0a;
+  border-color: #dc2626;
+}
+
+.status.not-detected {
+  background: #052e16;
+  border-color: #16a34a;
+}
+
+.status.unavailable {
+  background: #27272a;
+}
+
+.warning {
+  border-left: 3px solid #dc2626;
+  margin-top: 14px;
+  padding: 2px 0 2px 12px;
+}
+
+#checks-section,
+#evidence-section {
+  margin-top: 16px;
+}
+
+.check {
+  border-bottom: 1px solid #374151;
+  padding: 8px 0;
+}
+
+.check:last-child {
+  border-bottom: 0;
+}
+
+.check-heading {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.check-heading strong {
+  font-size: 12px;
+}
+
+.check p {
+  color: #9ca3af;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 10px;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.check-status {
+  border-radius: 4px;
+  flex-shrink: 0;
+  font-size: 10px;
+  padding: 2px 6px;
+  background: #374151;
+}
+
+.check-status.detected {
+  background: #991b1b;
+  color: #fee2e2;
+}
+
+.check-status.not-detected {
+  background: #166534;
+  color: #dcfce7;
+}
+
+#evidence {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#evidence li {
+  background: #1f2937;
+  border-radius: 4px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+  padding: 6px 8px;
+}
+
+.limitation,
+.updated {
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+[hidden] {
+  display: none !important;
+}

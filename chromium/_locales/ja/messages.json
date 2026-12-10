@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "HTTPヘッダー、IPアドレス、DNS、証明書を使用して、ブラウザーが対応する場合にCloudflareを信頼できない仲介者として表示します。"
+  },
+  "currentTab": {
+    "message": "現在のタブ"
+  },
+  "checking": {
+    "message": "確認中…"
+  },
+  "waitingResults": {
+    "message": "利用可能な確認結果を待っています。"
+  },
+  "warningTitle": {
+    "message": "安全でない接続と見なされます"
+  },
+  "warningBody": {
+    "message": "この拡張機能は選択した脅威モデルを適用し、Cloudflareを侵害された仲介者と見なします。CloudflareがサイトのTLSを終端するため、接続はユーザーとオリジン間のエンドツーエンドではありません。"
+  },
+  "warningAdvice": {
+    "message": "送信データはCloudflareからアクセス可能であると想定してください。許容できない場合はサイトを使用しないでください。"
+  },
+  "warningModel": {
+    "message": "これは選択した脅威モデルであり、特定のサーバーが侵害されたという技術的な確認ではありません。"
+  },
+  "checksTitle": {
+    "message": "確認結果"
+  },
+  "evidenceTitle": {
+    "message": "検出された指標"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAAおよびNSレコードはGoogle DNS-over-HTTPSで取得します。応答はブラウザーのDNSと異なる場合があります。メイン接続のIPはブラウザーが提供します。否定的な結果でもCloudflareが存在しないことは保証されません。"
+  },
+  "certificateLimitation": {
+    "message": "Firefoxは実際のTLS接続の証明書を表示します。ChromiumではsecurityInfoの対応がブラウザーの実装に依存し、利用できなくても他の確認は続行されます。Subject/IssuerにCloudflareが明示されている場合のみ照合します。第三者の認証局でもCloudflareがいないとは限りません。"
+  },
+  "checkHeaders": {
+    "message": "HTTPヘッダー"
+  },
+  "checkConnection": {
+    "message": "メイン接続のIP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAAおよびNS"
+  },
+  "checkCertificate": {
+    "message": "TLS証明書"
+  },
+  "statusPending": {
+    "message": "確認中"
+  },
+  "statusNotDetected": {
+    "message": "未検出"
+  },
+  "statusUnavailable": {
+    "message": "データなし"
+  },
+  "statusUnsupported": {
+    "message": "利用不可"
+  },
+  "statusNotApplicable": {
+    "message": "該当なし"
+  },
+  "insecureStatus": {
+    "message": "安全でない接続"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflareを検出しました。選択した脅威モデルでは仲介者は侵害されていると見なされます。"
+  },
+  "noCloudflareStatus": {
+    "message": "Cloudflareの指標は検出されませんでした"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "利用可能な確認のいずれでも一致しませんでした。"
+  },
+  "noDataStatus": {
+    "message": "データなし"
+  },
+  "noDataStatusDetail": {
+    "message": "通常のHTTP(S)ページを再読み込みして確認を実行してください。"
+  },
+  "updated": {
+    "message": "更新: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "安全でない接続: Cloudflareを検出"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Cloudflareの指標は検出されませんでした"
+  },
+  "connectionEvidence": {
+    "message": "メイン接続のIP"
+  },
+  "headersFound": {
+    "message": "特徴的なヘッダーが見つかりました"
+  },
+  "headersNotFound": {
+    "message": "特徴的なヘッダーは見つかりませんでした"
+  },
+  "ipUnavailable": {
+    "message": "ブラウザーがIPアドレスを提供しませんでした"
+  },
+  "dnsPending": {
+    "message": "Google DNS-over-HTTPSでA/AAAAおよびNSレコードを要求しています"
+  },
+  "certificatePending": {
+    "message": "証明書チェーンを確認しています"
+  },
+  "tlsNotUsed": {
+    "message": "TLSは使用されていません"
+  },
+  "securityInfoMissing": {
+    "message": "ブラウザーがこの接続のsecurityInfoを返しませんでした"
+  },
+  "securityInfoRejected": {
+    "message": "ブラウザーがsecurityInfoを拒否しました: $1"
+  },
+  "chromium144Required": {
+    "message": "この確認にはChromium 144以降が必要です"
+  },
+  "responseProcessingError": {
+    "message": "応答処理エラー: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "A/AAAAまたはNSレコードが返されませんでした"
+  },
+  "tlsInfoMissing": {
+    "message": "ブラウザーがTLS接続情報を返しませんでした"
+  },
+  "certificateChainMissing": {
+    "message": "証明書チェーンを利用できません"
+  },
+  "tlsSubject": {
+    "message": "TLSサブジェクト"
+  },
+  "tlsIssuer": {
+    "message": "TLS発行者"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

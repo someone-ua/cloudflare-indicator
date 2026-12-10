@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Tarayıcı desteklediğinde Cloudflare’i HTTP başlıkları, IP adresleri, DNS ve sertifikalarla güvenilmez aracı olarak işaretler."
+  },
+  "currentTab": {
+    "message": "Geçerli sekme"
+  },
+  "checking": {
+    "message": "Kontrol ediliyor…"
+  },
+  "waitingResults": {
+    "message": "Kullanılabilir kontrollerin sonuçları bekleniyor."
+  },
+  "warningTitle": {
+    "message": "Bağlantı güvensiz kabul ediliyor"
+  },
+  "warningBody": {
+    "message": "Bu uzantı seçilen tehdit modelini uygular: Cloudflare ele geçirilmiş bir aracı olarak kabul edilir. Cloudflare sitenin TLS bağlantısını sonlandırdığı için bağlantı, sizinle kaynak arasında uçtan uca değildir."
+  },
+  "warningAdvice": {
+    "message": "İletilen verilerin Cloudflare tarafından erişilebilir olduğunu varsayın. Bu kabul edilemezse siteyi kullanmayın."
+  },
+  "warningModel": {
+    "message": "Bu, seçilen tehdit modelidir; belirli bir sunucunun ele geçirildiğine dair teknik bir doğrulama değildir."
+  },
+  "checksTitle": {
+    "message": "Kontrol sonuçları"
+  },
+  "evidenceTitle": {
+    "message": "Algılanan göstergeler"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA ve NS kayıtları Google DNS-over-HTTPS üzerinden istenir; yanıt tarayıcının DNS’sinden farklı olabilir. Ana bağlantı IP’si tarayıcı tarafından sağlanır. Olumsuz sonuç Cloudflare’in bulunmadığını garanti etmez."
+  },
+  "certificateLimitation": {
+    "message": "Firefox gerçek TLS bağlantısının sertifikasını gösterir. Chromium’da securityInfo desteği tarayıcı uygulamasına bağlıdır; yoksa diğer kontroller devam eder. Yalnızca Subject/Issuer alanlarında açıkça Cloudflare geçmesi eşleştirilir: üçüncü taraf bir sertifika yetkilisi Cloudflare’in olmadığı anlamına gelmez."
+  },
+  "checkHeaders": {
+    "message": "HTTP başlıkları"
+  },
+  "checkConnection": {
+    "message": "Ana bağlantı IP’si"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA ve NS"
+  },
+  "checkCertificate": {
+    "message": "TLS sertifikası"
+  },
+  "statusPending": {
+    "message": "Kontrol ediliyor"
+  },
+  "statusNotDetected": {
+    "message": "Algılanmadı"
+  },
+  "statusUnavailable": {
+    "message": "Veri yok"
+  },
+  "statusUnsupported": {
+    "message": "Kullanılamıyor"
+  },
+  "statusNotApplicable": {
+    "message": "Uygulanamaz"
+  },
+  "insecureStatus": {
+    "message": "Güvensiz bağlantı"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare algılandı — seçilen tehdit modeline göre aracı ele geçirilmiş kabul edilir."
+  },
+  "noCloudflareStatus": {
+    "message": "Cloudflare göstergesi algılanmadı"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Kullanılabilir kontrollerin hiçbiri eşleşme bulamadı."
+  },
+  "noDataStatus": {
+    "message": "Veri yok"
+  },
+  "noDataStatusDetail": {
+    "message": "Kontrolü çalıştırmak için normal bir HTTP(S) sayfasını yeniden yükleyin."
+  },
+  "updated": {
+    "message": "Güncellendi: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Güvensiz bağlantı: Cloudflare algılandı"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Cloudflare göstergesi algılanmadı"
+  },
+  "connectionEvidence": {
+    "message": "Ana bağlantı IP’si"
+  },
+  "headersFound": {
+    "message": "Karakteristik başlıklar bulundu"
+  },
+  "headersNotFound": {
+    "message": "Karakteristik başlık bulunamadı"
+  },
+  "ipUnavailable": {
+    "message": "Tarayıcı bir IP adresi sağlamadı"
+  },
+  "dnsPending": {
+    "message": "Google DNS-over-HTTPS üzerinden A/AAAA ve NS kayıtları isteniyor"
+  },
+  "certificatePending": {
+    "message": "Sertifika zinciri kontrol ediliyor"
+  },
+  "tlsNotUsed": {
+    "message": "TLS kullanılmıyor"
+  },
+  "securityInfoMissing": {
+    "message": "Tarayıcı bu bağlantı için securityInfo döndürmedi"
+  },
+  "securityInfoRejected": {
+    "message": "Tarayıcı securityInfo’yu reddetti: $1"
+  },
+  "chromium144Required": {
+    "message": "Bu kontrol için Chromium 144 veya üzeri gereklidir"
+  },
+  "responseProcessingError": {
+    "message": "Yanıt işleme hatası: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "A/AAAA veya NS kaydı döndürülmedi"
+  },
+  "tlsInfoMissing": {
+    "message": "Tarayıcı TLS bağlantı bilgilerini döndürmedi"
+  },
+  "certificateChainMissing": {
+    "message": "Sertifika zinciri kullanılamıyor"
+  },
+  "tlsSubject": {
+    "message": "TLS konusu"
+  },
+  "tlsIssuer": {
+    "message": "TLS yayıncısı"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

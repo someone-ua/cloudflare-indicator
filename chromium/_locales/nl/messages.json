@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Markeert Cloudflare als een onbetrouwbare tussenpersoon op basis van HTTP-headers, IP-adressen, DNS en certificaten, indien ondersteund."
+  },
+  "currentTab": {
+    "message": "Huidig tabblad"
+  },
+  "checking": {
+    "message": "Controleren…"
+  },
+  "waitingResults": {
+    "message": "Wachten op resultaten van beschikbare controles."
+  },
+  "warningTitle": {
+    "message": "Verbinding wordt als onveilig beschouwd"
+  },
+  "warningBody": {
+    "message": "Deze extensie gebruikt het gekozen dreigingsmodel: Cloudflare wordt beschouwd als een gecompromitteerde tussenpersoon. Omdat Cloudflare de TLS van de site beëindigt, is de verbinding niet end-to-end tussen u en de oorsprong."
+  },
+  "warningAdvice": {
+    "message": "Ga ervan uit dat Cloudflare toegang heeft tot verzonden gegevens. Als dit onaanvaardbaar is, gebruik de site dan niet."
+  },
+  "warningModel": {
+    "message": "Dit is het gekozen dreigingsmodel, geen technische bevestiging dat een specifieke server is gecompromitteerd."
+  },
+  "checksTitle": {
+    "message": "Controleanalyse"
+  },
+  "evidenceTitle": {
+    "message": "Gedetecteerde indicatoren"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA- en NS-records worden opgevraagd via Google DNS-over-HTTPS; het antwoord kan afwijken van de DNS van de browser. Het IP van de hoofdverbinding wordt door de browser verstrekt. Een negatief resultaat garandeert niet dat Cloudflare afwezig is."
+  },
+  "certificateLimitation": {
+    "message": "Firefox toont het certificaat van de werkelijke TLS-verbinding. In Chromium hangt securityInfo-ondersteuning af van de browserimplementatie; andere controles gaan door als deze ontbreekt. Alleen expliciete vermeldingen van Cloudflare in Subject/Issuer worden vergeleken: een externe certificeringsinstantie betekent niet dat Cloudflare afwezig is."
+  },
+  "checkHeaders": {
+    "message": "HTTP-headers"
+  },
+  "checkConnection": {
+    "message": "IP van hoofdverbinding"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA en NS"
+  },
+  "checkCertificate": {
+    "message": "TLS-certificaat"
+  },
+  "statusPending": {
+    "message": "Bezig met controleren"
+  },
+  "statusNotDetected": {
+    "message": "Niet gedetecteerd"
+  },
+  "statusUnavailable": {
+    "message": "Geen gegevens"
+  },
+  "statusUnsupported": {
+    "message": "Niet beschikbaar"
+  },
+  "statusNotApplicable": {
+    "message": "Niet van toepassing"
+  },
+  "insecureStatus": {
+    "message": "Onveilige verbinding"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare gedetecteerd — volgens het gekozen dreigingsmodel wordt de tussenpersoon als gecompromitteerd beschouwd."
+  },
+  "noCloudflareStatus": {
+    "message": "Geen Cloudflare-indicatoren gedetecteerd"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Geen van de beschikbare controles leverde een overeenkomst op."
+  },
+  "noDataStatus": {
+    "message": "Geen gegevens"
+  },
+  "noDataStatusDetail": {
+    "message": "Herlaad een gewone HTTP(S)-pagina om de controle uit te voeren."
+  },
+  "updated": {
+    "message": "Bijgewerkt: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Onveilige verbinding: Cloudflare gedetecteerd"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Geen Cloudflare-indicatoren gedetecteerd"
+  },
+  "connectionEvidence": {
+    "message": "IP van hoofdverbinding"
+  },
+  "headersFound": {
+    "message": "Karakteristieke headers gevonden"
+  },
+  "headersNotFound": {
+    "message": "Geen karakteristieke headers gevonden"
+  },
+  "ipUnavailable": {
+    "message": "De browser heeft geen IP-adres verstrekt"
+  },
+  "dnsPending": {
+    "message": "A/AAAA- en NS-records opvragen via Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Certificaatketen controleren"
+  },
+  "tlsNotUsed": {
+    "message": "TLS wordt niet gebruikt"
+  },
+  "securityInfoMissing": {
+    "message": "De browser heeft geen securityInfo voor deze verbinding teruggegeven"
+  },
+  "securityInfoRejected": {
+    "message": "De browser heeft securityInfo geweigerd: $1"
+  },
+  "chromium144Required": {
+    "message": "Chromium 144 of nieuwer is vereist voor deze controle"
+  },
+  "responseProcessingError": {
+    "message": "Fout bij verwerken van antwoord: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "Geen A/AAAA- of NS-records teruggegeven"
+  },
+  "tlsInfoMissing": {
+    "message": "De browser heeft geen TLS-verbindingsgegevens teruggegeven"
+  },
+  "certificateChainMissing": {
+    "message": "De certificaatketen is niet beschikbaar"
+  },
+  "tlsSubject": {
+    "message": "TLS-subject"
+  },
+  "tlsIssuer": {
+    "message": "TLS-uitgever"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

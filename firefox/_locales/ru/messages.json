@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Помечает Cloudflare как ненадёжного посредника по HTTP-заголовкам, IP, DNS и сертификату при поддержке браузера."
+  },
+  "currentTab": {
+    "message": "Текущая вкладка"
+  },
+  "checking": {
+    "message": "Проверка…"
+  },
+  "waitingResults": {
+    "message": "Ожидание результатов доступных проверок."
+  },
+  "warningTitle": {
+    "message": "Соединение считается ненадёжным"
+  },
+  "warningBody": {
+    "message": "Расширение исходит из заданной модели угроз: Cloudflare рассматривается как скомпрометированный посредник. Поскольку Cloudflare завершает TLS для сайта, соединение не является сквозным между вами и источником."
+  },
+  "warningAdvice": {
+    "message": "Передаваемые данные следует считать доступными Cloudflare. Если это неприемлемо, не используйте сайт."
+  },
+  "warningModel": {
+    "message": "Это выбранная модель угроз, а не техническое подтверждение взлома конкретного сервера."
+  },
+  "checksTitle": {
+    "message": "Результаты проверок"
+  },
+  "evidenceTitle": {
+    "message": "Обнаруженные признаки"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA и NS запрашиваются через Google DNS-over-HTTPS; ответ может отличаться от DNS браузера. IP основного соединения предоставляет браузер. Отрицательный результат не гарантирует отсутствие Cloudflare."
+  },
+  "certificateLimitation": {
+    "message": "Firefox показывает сертификат реального TLS-соединения. В Chromium поддержка securityInfo зависит от конкретной реализации браузера; если данных нет, остальные проверки продолжают работать. Совпадение ищется только по явному упоминанию Cloudflare в Subject/Issuer: сторонний удостоверяющий центр не означает отсутствие Cloudflare."
+  },
+  "checkHeaders": {
+    "message": "HTTP-заголовки"
+  },
+  "checkConnection": {
+    "message": "IP основного соединения"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA и NS"
+  },
+  "checkCertificate": {
+    "message": "TLS-сертификат"
+  },
+  "statusPending": {
+    "message": "Проверяется"
+  },
+  "statusNotDetected": {
+    "message": "Не обнаружен"
+  },
+  "statusUnavailable": {
+    "message": "Нет данных"
+  },
+  "statusUnsupported": {
+    "message": "Недоступно"
+  },
+  "statusNotApplicable": {
+    "message": "Не применимо"
+  },
+  "insecureStatus": {
+    "message": "Ненадёжное соединение"
+  },
+  "insecureStatusDetail": {
+    "message": "Обнаружен Cloudflare — по выбранной модели угроз посредник считается скомпрометированным."
+  },
+  "noCloudflareStatus": {
+    "message": "Признаки Cloudflare не обнаружены"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Ни одна доступная проверка не дала совпадения."
+  },
+  "noDataStatus": {
+    "message": "Нет данных"
+  },
+  "noDataStatusDetail": {
+    "message": "Перезагрузите обычную HTTP(S)-страницу, чтобы выполнить проверку."
+  },
+  "updated": {
+    "message": "Обновлено: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Ненадёжное соединение: обнаружен Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Признаки Cloudflare не обнаружены"
+  },
+  "connectionEvidence": {
+    "message": "IP основного соединения"
+  },
+  "headersFound": {
+    "message": "Есть характерные заголовки"
+  },
+  "headersNotFound": {
+    "message": "Характерных заголовков нет"
+  },
+  "ipUnavailable": {
+    "message": "IP не сообщён браузером"
+  },
+  "dnsPending": {
+    "message": "Запрос A/AAAA и NS через Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Проверка цепочки сертификатов"
+  },
+  "tlsNotUsed": {
+    "message": "TLS не используется"
+  },
+  "securityInfoMissing": {
+    "message": "Браузер не вернул securityInfo для соединения"
+  },
+  "securityInfoRejected": {
+    "message": "securityInfo отклонён браузером: $1"
+  },
+  "chromium144Required": {
+    "message": "Для этой проверки нужен Chromium 144+"
+  },
+  "responseProcessingError": {
+    "message": "Ошибка обработки ответа: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "Записи A/AAAA и NS не возвращены"
+  },
+  "tlsInfoMissing": {
+    "message": "Браузер не вернул сведения о TLS-соединении"
+  },
+  "certificateChainMissing": {
+    "message": "Цепочка сертификатов недоступна"
+  },
+  "tlsSubject": {
+    "message": "TLS subject"
+  },
+  "tlsIssuer": {
+    "message": "TLS issuer"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

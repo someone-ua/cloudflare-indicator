@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "브라우저가 지원하는 경우 HTTP 헤더, IP 주소, DNS 및 인증서를 사용하여 Cloudflare를 신뢰할 수 없는 중개자로 표시합니다."
+  },
+  "currentTab": {
+    "message": "현재 탭"
+  },
+  "checking": {
+    "message": "확인 중…"
+  },
+  "waitingResults": {
+    "message": "사용 가능한 확인 결과를 기다리는 중입니다."
+  },
+  "warningTitle": {
+    "message": "안전하지 않은 연결로 간주됨"
+  },
+  "warningBody": {
+    "message": "이 확장 기능은 선택한 위협 모델을 적용하여 Cloudflare를 침핵된 중개자로 간주합니다. Cloudflare가 사이트의 TLS를 종료하므로 이 연결은 사용자와 오리진 간의 종단 간 연결이 아닙니다."
+  },
+  "warningAdvice": {
+    "message": "전송되는 데이터를 Cloudflare가 볼 수 있다고 가정하세요. 이를 허용할 수 없다면 사이트를 사용하지 마세요."
+  },
+  "warningModel": {
+    "message": "이것은 선택한 위협 모델이며 특정 서버가 침핵되었다는 기술적 확인은 아닙니다."
+  },
+  "checksTitle": {
+    "message": "확인 결과"
+  },
+  "evidenceTitle": {
+    "message": "감지된 지표"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA 및 NS 레코드는 Google DNS-over-HTTPS를 통해 요청하며 응답은 브라우저 DNS와 다를 수 있습니다. 기본 연결 IP는 브라우저가 제공합니다. 음성 결과가 Cloudflare가 없음을 보장하지는 않습니다."
+  },
+  "certificateLimitation": {
+    "message": "Firefox는 실제 TLS 연결의 인증서를 표시합니다. Chromium에서 securityInfo 지원은 브라우저 구현에 따라 다륾니다. 사용할 수 없어도 다른 확인은 계속됩니다. Subject/Issuer에 Cloudflare가 명시된 경우만 일치시키며, 제3자 인증 기관이라고 Cloudflare가 없는 것은 아닙니다."
+  },
+  "checkHeaders": {
+    "message": "HTTP 헤더"
+  },
+  "checkConnection": {
+    "message": "기본 연결 IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA 및 NS"
+  },
+  "checkCertificate": {
+    "message": "TLS 인증서"
+  },
+  "statusPending": {
+    "message": "확인 중"
+  },
+  "statusNotDetected": {
+    "message": "감지되지 않음"
+  },
+  "statusUnavailable": {
+    "message": "데이터 없음"
+  },
+  "statusUnsupported": {
+    "message": "사용할 수 없음"
+  },
+  "statusNotApplicable": {
+    "message": "해당 없음"
+  },
+  "insecureStatus": {
+    "message": "안전하지 않은 연결"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare가 감지되었습니다. 선택한 위협 모델에 따라 중개자가 침핵된 것으로 간주됩니다."
+  },
+  "noCloudflareStatus": {
+    "message": "Cloudflare 지표가 감지되지 않았습니다"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "사용 가능한 어떤 확인에서도 일치하는 항목이 없었습니다."
+  },
+  "noDataStatus": {
+    "message": "데이터 없음"
+  },
+  "noDataStatusDetail": {
+    "message": "일반 HTTP(S) 페이지를 새로고침하여 확인을 실행하세요."
+  },
+  "updated": {
+    "message": "업데이트: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "안전하지 않은 연결: Cloudflare 감지됨"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Cloudflare 지표가 감지되지 않았습니다"
+  },
+  "connectionEvidence": {
+    "message": "기본 연결 IP"
+  },
+  "headersFound": {
+    "message": "특징적인 헤더를 찾았습니다"
+  },
+  "headersNotFound": {
+    "message": "특징적인 헤더를 찾지 못했습니다"
+  },
+  "ipUnavailable": {
+    "message": "브라우저가 IP 주소를 제공하지 않았습니다"
+  },
+  "dnsPending": {
+    "message": "Google DNS-over-HTTPS를 통해 A/AAAA 및 NS 레코드를 요청하는 중"
+  },
+  "certificatePending": {
+    "message": "인증서 체인을 확인하는 중"
+  },
+  "tlsNotUsed": {
+    "message": "TLS가 사용되지 않음"
+  },
+  "securityInfoMissing": {
+    "message": "브라우저가 이 연결의 securityInfo를 반환하지 않았습니다"
+  },
+  "securityInfoRejected": {
+    "message": "브라우저가 securityInfo를 거부했습니다: $1"
+  },
+  "chromium144Required": {
+    "message": "이 확인에는 Chromium 144 이상이 필요합니다"
+  },
+  "responseProcessingError": {
+    "message": "응답 처리 오류: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "A/AAAA 또는 NS 레코드가 반환되지 않았습니다"
+  },
+  "tlsInfoMissing": {
+    "message": "브라우저가 TLS 연결 정보를 반환하지 않았습니다"
+  },
+  "certificateChainMissing": {
+    "message": "인증서 체인을 사용할 수 없습니다"
+  },
+  "tlsSubject": {
+    "message": "TLS 주체"
+  },
+  "tlsIssuer": {
+    "message": "TLS 발급자"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

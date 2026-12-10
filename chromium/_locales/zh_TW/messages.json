@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "在瀏覽器支援的情況下，透過HTTP標頭、IP位址、DNS和憑證將Cloudflare標記為不可信的中介。"
+  },
+  "currentTab": {
+    "message": "目前分頁"
+  },
+  "checking": {
+    "message": "正在檢查…"
+  },
+  "waitingResults": {
+    "message": "正在等待可用檢查的結果。"
+  },
+  "warningTitle": {
+    "message": "連線被視為不安全"
+  },
+  "warningBody": {
+    "message": "此擴充功能採用所選威脅模型：Cloudflare被視為已遭入侵的中介。由於Cloudflare終止網站的TLS連線，因此該連線並非您與來源之間的端對端連線。"
+  },
+  "warningAdvice": {
+    "message": "應假定Cloudflare可以存取傳輸的資料。如果無法接受，請勿使用該網站。"
+  },
+  "warningModel": {
+    "message": "這是所選的威脅模型，並非對特定伺服器已遭入侵的技術確認。"
+  },
+  "checksTitle": {
+    "message": "檢查結果"
+  },
+  "evidenceTitle": {
+    "message": "偵測到的跡象"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA和NS記錄透過Google DNS-over-HTTPS查詢；答案可能與瀏覽器DNS不同。主連線IP由瀏覽器提供。否定結果不能保證不存在Cloudflare。"
+  },
+  "certificateLimitation": {
+    "message": "Firefox顯示實際TLS連線的憑證。在Chromium中，securityInfo支援取決於瀏覽器實作；如果不可用，其他檢查仍會繼續。僅比對Subject/Issuer中明確提到的Cloudflare：第三方憑證機構並不表示不存在Cloudflare。"
+  },
+  "checkHeaders": {
+    "message": "HTTP標頭"
+  },
+  "checkConnection": {
+    "message": "主連線IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA和NS"
+  },
+  "checkCertificate": {
+    "message": "TLS憑證"
+  },
+  "statusPending": {
+    "message": "正在檢查"
+  },
+  "statusNotDetected": {
+    "message": "未偵測到"
+  },
+  "statusUnavailable": {
+    "message": "無資料"
+  },
+  "statusUnsupported": {
+    "message": "不可用"
+  },
+  "statusNotApplicable": {
+    "message": "不適用"
+  },
+  "insecureStatus": {
+    "message": "不安全連線"
+  },
+  "insecureStatusDetail": {
+    "message": "偵測到Cloudflare——根據所選威脅模型，該中介被視為已遭入侵。"
+  },
+  "noCloudflareStatus": {
+    "message": "未偵測到Cloudflare跡象"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "所有可用檢查均未發現相符項目。"
+  },
+  "noDataStatus": {
+    "message": "無資料"
+  },
+  "noDataStatusDetail": {
+    "message": "重新載入一般HTTP(S)頁面以執行檢查。"
+  },
+  "updated": {
+    "message": "更新時間：$1"
+  },
+  "actionInsecureTitle": {
+    "message": "不安全連線：偵測到Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "未偵測到Cloudflare跡象"
+  },
+  "connectionEvidence": {
+    "message": "主連線IP"
+  },
+  "headersFound": {
+    "message": "找到特徵標頭"
+  },
+  "headersNotFound": {
+    "message": "未找到特徵標頭"
+  },
+  "ipUnavailable": {
+    "message": "瀏覽器未提供IP位址"
+  },
+  "dnsPending": {
+    "message": "正在透過Google DNS-over-HTTPS請求A/AAAA和NS記錄"
+  },
+  "certificatePending": {
+    "message": "正在檢查憑證鏈"
+  },
+  "tlsNotUsed": {
+    "message": "未使用TLS"
+  },
+  "securityInfoMissing": {
+    "message": "瀏覽器未傳回此連線的securityInfo"
+  },
+  "securityInfoRejected": {
+    "message": "瀏覽器拒絕了securityInfo：$1"
+  },
+  "chromium144Required": {
+    "message": "此檢查需要Chromium 144或更新版本"
+  },
+  "responseProcessingError": {
+    "message": "回應處理錯誤：$1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS：HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "未傳回A/AAAA或NS記錄"
+  },
+  "tlsInfoMissing": {
+    "message": "瀏覽器未傳回TLS連線資訊"
+  },
+  "certificateChainMissing": {
+    "message": "憑證鏈不可用"
+  },
+  "tlsSubject": {
+    "message": "TLS主體"
+  },
+  "tlsIssuer": {
+    "message": "TLS簽發者"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

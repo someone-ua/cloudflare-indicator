@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "ब्राउज़र द्वारा समर्थित होने पर HTTP हेडर, IP पते, DNS और प्रमाणपत्रों के आधार पर Cloudflare को अविश्वसनीय मध्यस्थ के रूप में चिह्नित करता है।"
+  },
+  "currentTab": {
+    "message": "वर्तमान टैब"
+  },
+  "checking": {
+    "message": "जाँच जारी…"
+  },
+  "waitingResults": {
+    "message": "उपलब्ध जाँचों के परिणामों की प्रतीक्षा है।"
+  },
+  "warningTitle": {
+    "message": "कनेक्शन असुरक्षित माना जाता है"
+  },
+  "warningBody": {
+    "message": "यह एक्सटेंशन चुने गए खतरे के मॉडल को लागू करता है: Cloudflare को समझौता किया गया मध्यस्थ माना जाता है। चूँकि Cloudflare साइट का TLS समाप्त करता है, कनेक्शन आप और मूल स्रोत के बीच एंड-टू-एंड नहीं है।"
+  },
+  "warningAdvice": {
+    "message": "मान लें कि प्रेषित डेटा Cloudflare के लिए उपलब्ध है। यदि यह स्वीकार्य नहीं है, तो साइट का उपयोग न करें।"
+  },
+  "warningModel": {
+    "message": "यह चुना गया खतरा मॉडल है, किसी विशेष सर्वर के समझौता होने की तकनीकी पुष्टि नहीं।"
+  },
+  "checksTitle": {
+    "message": "जाँच परिणाम"
+  },
+  "evidenceTitle": {
+    "message": "पाए गए संकेतक"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA और NS रिकॉर्ड Google DNS-over-HTTPS से मांगे जाते हैं; उत्तर ब्राउज़र के DNS से भिन्न हो सकता है। मुख्य कनेक्शन IP ब्राउज़र देता है। नकारात्मक परिणाम Cloudflare की अनुपस्थिति की गारंटी नहीं देता।"
+  },
+  "certificateLimitation": {
+    "message": "Firefox वास्तविक TLS कनेक्शन का प्रमाणपत्र दिखाता है। Chromium में securityInfo समर्थन ब्राउज़र कार्यान्वयन पर निर्भर है; उपलब्ध न होने पर अन्य जाँचें जारी रहती हैं। Subject/Issuer में केवल Cloudflare के स्पष्ट उल्लेख मिलाए जाते हैं: तीसरे पक्ष का प्रमाणपत्र प्राधिकारी Cloudflare की अनुपस्थिति नहीं दर्शाता।"
+  },
+  "checkHeaders": {
+    "message": "HTTP हेडर"
+  },
+  "checkConnection": {
+    "message": "मुख्य कनेक्शन IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA और NS"
+  },
+  "checkCertificate": {
+    "message": "TLS प्रमाणपत्र"
+  },
+  "statusPending": {
+    "message": "जाँच जारी"
+  },
+  "statusNotDetected": {
+    "message": "नहीं मिला"
+  },
+  "statusUnavailable": {
+    "message": "कोई डेटा नहीं"
+  },
+  "statusUnsupported": {
+    "message": "उपलब्ध नहीं"
+  },
+  "statusNotApplicable": {
+    "message": "लागू नहीं"
+  },
+  "insecureStatus": {
+    "message": "असुरक्षित कनेक्शन"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare मिला — चुने गए खतरे के मॉडल के अनुसार मध्यस्थ समझौता किया गया माना जाता है।"
+  },
+  "noCloudflareStatus": {
+    "message": "Cloudflare के कोई संकेतक नहीं मिले"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "किसी भी उपलब्ध जाँच से मिलान नहीं मिला।"
+  },
+  "noDataStatus": {
+    "message": "कोई डेटा नहीं"
+  },
+  "noDataStatusDetail": {
+    "message": "जाँच करने के लिए सामान्य HTTP(S) पृष्ठ को फिर से लोड करें।"
+  },
+  "updated": {
+    "message": "अपडेट किया गया: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "असुरक्षित कनेक्शन: Cloudflare मिला"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Cloudflare के कोई संकेतक नहीं मिले"
+  },
+  "connectionEvidence": {
+    "message": "मुख्य कनेक्शन IP"
+  },
+  "headersFound": {
+    "message": "विशिष्ट हेडर मिले"
+  },
+  "headersNotFound": {
+    "message": "कोई विशिष्ट हेडर नहीं मिला"
+  },
+  "ipUnavailable": {
+    "message": "ब्राउज़र ने IP पता नहीं दिया"
+  },
+  "dnsPending": {
+    "message": "Google DNS-over-HTTPS से A/AAAA और NS रिकॉर्ड मांगे जा रहे हैं"
+  },
+  "certificatePending": {
+    "message": "प्रमाणपत्र श्रृंखला की जाँच की जा रही है"
+  },
+  "tlsNotUsed": {
+    "message": "TLS उपयोग में नहीं है"
+  },
+  "securityInfoMissing": {
+    "message": "ब्राउज़र ने इस कनेक्शन के लिए securityInfo नहीं लौटाया"
+  },
+  "securityInfoRejected": {
+    "message": "ब्राउज़र ने securityInfo अस्वीकार कर दिया: $1"
+  },
+  "chromium144Required": {
+    "message": "इस जाँच के लिए Chromium 144 या उसके बाद का संस्करण आवश्यक है"
+  },
+  "responseProcessingError": {
+    "message": "प्रतिक्रिया प्रसंस्करण त्रुटि: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "कोई A/AAAA या NS रिकॉर्ड नहीं मिला"
+  },
+  "tlsInfoMissing": {
+    "message": "ब्राउज़र ने TLS कनेक्शन की जानकारी नहीं लौटाई"
+  },
+  "certificateChainMissing": {
+    "message": "प्रमाणपत्र श्रृंखला उपलब्ध नहीं है"
+  },
+  "tlsSubject": {
+    "message": "TLS विषय"
+  },
+  "tlsIssuer": {
+    "message": "TLS जारीकर्ता"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

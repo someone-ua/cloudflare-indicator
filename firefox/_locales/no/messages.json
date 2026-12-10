@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Marks Cloudflare as an untrusted intermediary using HTTP headers, IP addresses, DNS, and certificates when supported."
+  },
+  "currentTab": {
+    "message": "Current tab"
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "waitingResults": {
+    "message": "Waiting for available checks."
+  },
+  "warningTitle": {
+    "message": "Connection considered insecure"
+  },
+  "warningBody": {
+    "message": "This extension uses the selected threat model: Cloudflare is treated as a compromised intermediary. Because Cloudflare terminates TLS for the site, the connection is not end-to-end between you and the origin."
+  },
+  "warningAdvice": {
+    "message": "Assume that transmitted data is accessible to Cloudflare. If this is unacceptable, do not use the site."
+  },
+  "warningModel": {
+    "message": "This is a chosen threat model, not technical confirmation that a particular server has been compromised."
+  },
+  "checksTitle": {
+    "message": "Check results"
+  },
+  "evidenceTitle": {
+    "message": "Detected indicators"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA and NS records are requested through Google DNS-over-HTTPS; the answer may differ from the browser's DNS. The main connection IP is provided by the browser. A negative result does not guarantee the absence of Cloudflare."
+  },
+  "certificateLimitation": {
+    "message": "Firefox shows the certificate of the actual TLS connection. In Chromium, securityInfo support depends on the browser implementation; other checks continue if it is unavailable. Only explicit mentions of Cloudflare in Subject/Issuer are matched: a third-party certificate authority does not mean Cloudflare is absent."
+  },
+  "checkHeaders": {
+    "message": "HTTP headers"
+  },
+  "checkConnection": {
+    "message": "Main connection IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA and NS"
+  },
+  "checkCertificate": {
+    "message": "TLS certificate"
+  },
+  "statusPending": {
+    "message": "Checking"
+  },
+  "statusNotDetected": {
+    "message": "Not detected"
+  },
+  "statusUnavailable": {
+    "message": "No data"
+  },
+  "statusUnsupported": {
+    "message": "Unsupported"
+  },
+  "statusNotApplicable": {
+    "message": "Not applicable"
+  },
+  "insecureStatus": {
+    "message": "Insecure connection"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare detected — under the selected threat model, the intermediary is considered compromised."
+  },
+  "noCloudflareStatus": {
+    "message": "No Cloudflare indicators detected"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "None of the available checks produced a match."
+  },
+  "noDataStatus": {
+    "message": "No data"
+  },
+  "noDataStatusDetail": {
+    "message": "Reload a regular HTTP(S) page to run the check."
+  },
+  "updated": {
+    "message": "Updated: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Insecure connection: Cloudflare detected"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "No Cloudflare indicators detected"
+  },
+  "connectionEvidence": {
+    "message": "Main connection IP"
+  },
+  "headersFound": {
+    "message": "Characteristic headers found"
+  },
+  "headersNotFound": {
+    "message": "No characteristic headers found"
+  },
+  "ipUnavailable": {
+    "message": "The browser did not provide an IP address"
+  },
+  "dnsPending": {
+    "message": "Requesting A/AAAA and NS records via Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Checking the certificate chain"
+  },
+  "tlsNotUsed": {
+    "message": "TLS is not used"
+  },
+  "securityInfoMissing": {
+    "message": "The browser did not return securityInfo for this connection"
+  },
+  "securityInfoRejected": {
+    "message": "securityInfo was rejected by the browser: $1"
+  },
+  "chromium144Required": {
+    "message": "Chromium 144+ is required for this check"
+  },
+  "responseProcessingError": {
+    "message": "Response processing error: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "No A/AAAA or NS records returned"
+  },
+  "tlsInfoMissing": {
+    "message": "The browser did not return TLS connection information"
+  },
+  "certificateChainMissing": {
+    "message": "The certificate chain is unavailable"
+  },
+  "tlsSubject": {
+    "message": "TLS subject"
+  },
+  "tlsIssuer": {
+    "message": "TLS issuer"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

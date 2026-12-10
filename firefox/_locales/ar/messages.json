@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "يضع علامة على Cloudflare كوسيط غير موثوق به يستخدم رؤوس HTTP وعناوين IP وDNS والشهادات عند دعمها."
+  },
+  "currentTab": {
+    "message": "علامة التبويب الحالية"
+  },
+  "checking": {
+    "message": "جارٍ التحقق…"
+  },
+  "waitingResults": {
+    "message": "في انتظار الشيكات المتاحة."
+  },
+  "warningTitle": {
+    "message": "يعتبر الاتصال غير آمن"
+  },
+  "warningBody": {
+    "message": "يستخدم هذا الملحق نموذج التهديد المحدد: يتم التعامل مع Cloudflare كوسيط مخترق. نظرًا لأن Cloudflare ينهي TLS للموقع، فإن الاتصال لا يكون شاملاً بينك وبين المصدر."
+  },
+  "warningAdvice": {
+    "message": "افترض أن البيانات المرسلة يمكن الوصول إليها بواسطة Cloudflare. إذا كان هذا غير مقبول، فلا تستخدم الموقع."
+  },
+  "warningModel": {
+    "message": "هذا نموذج تهديد مختار، وليس تأكيدًا فنيًا على تعرض خادم معين للاختراق."
+  },
+  "checksTitle": {
+    "message": "التحقق من النتائج"
+  },
+  "evidenceTitle": {
+    "message": "المؤشرات المكتشفة"
+  },
+  "dnsLimitation": {
+    "message": "يتم طلب سجلات DNS A/AAAA وNS من خلال Google DNS-over-HTTPS؛ قد تختلف الإجابة عن DNS الخاص بالمتصفح. يتم توفير عنوان IP الرئيسي للاتصال بواسطة المتصفح. النتيجة السلبية لا تضمن غياب Cloudflare."
+  },
+  "certificateLimitation": {
+    "message": "يعرض Firefox شهادة اتصال TLS الفعلي. في Chromium، يعتمد دعم SecurityInfo على تنفيذ المتصفح؛ وتستمر عمليات التحقق الأخرى في حالة عدم توفرها. تتم مطابقة الإشارات الصريحة فقط لـ Cloudflare في الموضوع/جهة الإصدار: لا يعني مرجع مصدق من جهة خارجية أن Cloudflare غائب."
+  },
+  "checkHeaders": {
+    "message": "رؤوس HTTP"
+  },
+  "checkConnection": {
+    "message": "IP الاتصال الرئيسي"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA وNS"
+  },
+  "checkCertificate": {
+    "message": "شهادة TLS"
+  },
+  "statusPending": {
+    "message": "التحقق"
+  },
+  "statusNotDetected": {
+    "message": "لم يتم الكشف عنها"
+  },
+  "statusUnavailable": {
+    "message": "لا توجد بيانات"
+  },
+  "statusUnsupported": {
+    "message": "غير مدعوم"
+  },
+  "statusNotApplicable": {
+    "message": "لا ينطبق"
+  },
+  "insecureStatus": {
+    "message": "اتصال غير آمن"
+  },
+  "insecureStatusDetail": {
+    "message": "تم اكتشاف Cloudflare — في ظل نموذج التهديد المحدد، يعتبر الوسيط مخترقًا."
+  },
+  "noCloudflareStatus": {
+    "message": "لم يتم اكتشاف مؤشرات Cloudflare"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "لم تنتج أي من عمليات التحقق المتاحة أي تطابق."
+  },
+  "noDataStatus": {
+    "message": "لا توجد بيانات"
+  },
+  "noDataStatusDetail": {
+    "message": "أعد تحميل صفحة HTTP(S) عادية لتشغيل الفحص."
+  },
+  "updated": {
+    "message": "Updated: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "اتصال غير آمن: تم اكتشاف Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "لم يتم اكتشاف مؤشرات Cloudflare"
+  },
+  "connectionEvidence": {
+    "message": "IP الاتصال الرئيسي"
+  },
+  "headersFound": {
+    "message": "تم العثور على رؤوس مميزة"
+  },
+  "headersNotFound": {
+    "message": "لم يتم العثور على رؤوس مميزة"
+  },
+  "ipUnavailable": {
+    "message": "لم يقدم المتصفح عنوان IP"
+  },
+  "dnsPending": {
+    "message": "طلب سجلات A/AAAA وNS عبر Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "التحقق من سلسلة الشهادة"
+  },
+  "tlsNotUsed": {
+    "message": "لا يتم استخدام TLS"
+  },
+  "securityInfoMissing": {
+    "message": "لم يُرجع المتصفح معلومات الأمان لهذا الاتصال"
+  },
+  "securityInfoRejected": {
+    "message": "تم رفض SecurityInfo بواسطة المتصفح: $1"
+  },
+  "chromium144Required": {
+    "message": "مطلوب Chromium 144+ لإجراء هذا الفحص"
+  },
+  "responseProcessingError": {
+    "message": "خطأ في معالجة الاستجابة: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS عبر HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "لم يتم إرجاع أي سجلات A/AAAA أو NS"
+  },
+  "tlsInfoMissing": {
+    "message": "لم يُرجع المتصفح معلومات اتصال TLS"
+  },
+  "certificateChainMissing": {
+    "message": "سلسلة الشهادة غير متوفرة"
+  },
+  "tlsSubject": {
+    "message": "موضوع TLS"
+  },
+  "tlsIssuer": {
+    "message": "مصدر TLS"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

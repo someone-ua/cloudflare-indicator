@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "מסמן את Cloudflare כמתווך בלתי מהימן באמצעות כותרות HTTP, כתובות IP, DNS ואישורים, כאשר הדפדפן תומך בכך."
+  },
+  "currentTab": {
+    "message": "הכרטיסייה הנוכחית"
+  },
+  "checking": {
+    "message": "בודק…"
+  },
+  "waitingResults": {
+    "message": "ממתין לתוצאות הבדיקות הזמינות."
+  },
+  "warningTitle": {
+    "message": "החיבור נחשב ללא מאובטח"
+  },
+  "warningBody": {
+    "message": "התוסף פועל לפי מודל האיום שנבחר: Cloudflare נחשב למתווך פרוץ. מאחר ש-Cloudflare מסיים את חיבור ה-TLS של האתר, החיבור אינו מקצה לקצה בינך לבין המקור."
+  },
+  "warningAdvice": {
+    "message": "יש להניח שהנתונים המועברים נגישים ל-Cloudflare. אם זה בלתי מתקבל על הדעת, אל תשתמש באתר."
+  },
+  "warningModel": {
+    "message": "זהו מודל האיום שנבחר, ולא אישור טכני ששרת מסוים נפרץ."
+  },
+  "checksTitle": {
+    "message": "תוצאות הבדיקות"
+  },
+  "evidenceTitle": {
+    "message": "אינדיקטורים שהתגלו"
+  },
+  "dnsLimitation": {
+    "message": "רשומות DNS A/AAAA ו-NS מתבקשות דרך Google DNS-over-HTTPS; התשובה עשויה להיות שונה מה-DNS של הדפדפן. כתובת ה-IP של החיבור הראשי מסופקת על ידי הדפדפן. תוצאה שלילית אינה מבטיחה ש-Cloudflare אינו קיים."
+  },
+  "certificateLimitation": {
+    "message": "Firefox מציג את אישור חיבור ה-TLS בפועל. ב-Chromium, התמיכה ב-securityInfo תלויה במימוש הדפדפן; הבדיקות האחרות נמשכות גם אם הוא אינו זמין. מתבצעת התאמה רק לאזכורים מפורשים של Cloudflare ב-Subject/Issuer: רשות אישורים חיצונית אינה אומרת ש-Cloudflare אינו קיים."
+  },
+  "checkHeaders": {
+    "message": "כותרות HTTP"
+  },
+  "checkConnection": {
+    "message": "IP של החיבור הראשי"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA ו-NS"
+  },
+  "checkCertificate": {
+    "message": "אישור TLS"
+  },
+  "statusPending": {
+    "message": "בודק"
+  },
+  "statusNotDetected": {
+    "message": "לא התגלה"
+  },
+  "statusUnavailable": {
+    "message": "אין נתונים"
+  },
+  "statusUnsupported": {
+    "message": "לא זמין"
+  },
+  "statusNotApplicable": {
+    "message": "לא רלוונטי"
+  },
+  "insecureStatus": {
+    "message": "חיבור לא מאובטח"
+  },
+  "insecureStatusDetail": {
+    "message": "Cloudflare התגלה — לפי מודל האיום שנבחר, המתווך נחשב לפרוץ."
+  },
+  "noCloudflareStatus": {
+    "message": "לא התגלו אינדיקטורים של Cloudflare"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "אף אחת מהבדיקות הזמינות לא הניבה התאמה."
+  },
+  "noDataStatus": {
+    "message": "אין נתונים"
+  },
+  "noDataStatusDetail": {
+    "message": "טען מחדש דף HTTP(S) רגיל כדי להפעיל את הבדיקה."
+  },
+  "updated": {
+    "message": "עודכן: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "חיבור לא מאובטח: Cloudflare התגלה"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "לא התגלו אינדיקטורים של Cloudflare"
+  },
+  "connectionEvidence": {
+    "message": "IP של החיבור הראשי"
+  },
+  "headersFound": {
+    "message": "נמצאו כותרות אופייניות"
+  },
+  "headersNotFound": {
+    "message": "לא נמצאו כותרות אופייניות"
+  },
+  "ipUnavailable": {
+    "message": "הדפדפן לא סיפק כתובת IP"
+  },
+  "dnsPending": {
+    "message": "מבקש רשומות A/AAAA ו-NS דרך Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "בודק את שרשרת האישורים"
+  },
+  "tlsNotUsed": {
+    "message": "TLS אינו בשימוש"
+  },
+  "securityInfoMissing": {
+    "message": "הדפדפן לא החזיר securityInfo עבור חיבור זה"
+  },
+  "securityInfoRejected": {
+    "message": "הדפדפן דחה את securityInfo: $1"
+  },
+  "chromium144Required": {
+    "message": "נדרש Chromium 144 ומעלה לבדיקה זו"
+  },
+  "responseProcessingError": {
+    "message": "שגיאת עיבוד תגובה: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "לא הוחזרו רשומות A/AAAA או NS"
+  },
+  "tlsInfoMissing": {
+    "message": "הדפדפן לא החזיר מידע על חיבור TLS"
+  },
+  "certificateChainMissing": {
+    "message": "שרשרת האישורים אינה זמינה"
+  },
+  "tlsSubject": {
+    "message": "נושא TLS"
+  },
+  "tlsIssuer": {
+    "message": "מנפיק TLS"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

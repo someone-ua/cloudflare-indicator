@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "在浏览器支持的情况下，通过HTTP标头、IP地址、DNS和证书将Cloudflare标记为不可信的中介。"
+  },
+  "currentTab": {
+    "message": "当前标签页"
+  },
+  "checking": {
+    "message": "正在检查…"
+  },
+  "waitingResults": {
+    "message": "正在等待可用检查的结果。"
+  },
+  "warningTitle": {
+    "message": "连接被视为不安全"
+  },
+  "warningBody": {
+    "message": "此扩展采用所选威胁模型：Cloudflare被视为已遭入侵的中介。由于Cloudflare终止网站的TLS连接，因此该连接并非您与源站之间的端到端连接。"
+  },
+  "warningAdvice": {
+    "message": "应假定Cloudflare能够访问传输的数据。如果无法接受，请不要使用该网站。"
+  },
+  "warningModel": {
+    "message": "这是所选的威胁模型，并非对特定服务器已遭入侵的技术确认。"
+  },
+  "checksTitle": {
+    "message": "检查结果"
+  },
+  "evidenceTitle": {
+    "message": "检测到的迹象"
+  },
+  "dnsLimitation": {
+    "message": "DNS A/AAAA和NS记录通过Google DNS-over-HTTPS查询；答案可能与浏览器DNS不同。主连接IP由浏览器提供。否定结果不能保证不存在Cloudflare。"
+  },
+  "certificateLimitation": {
+    "message": "Firefox显示实际TLS连接的证书。在Chromium中，securityInfo支持取决于浏览器实现；如果不可用，其他检查仍会继续。仅匹配Subject/Issuer中明确提到的Cloudflare：第三方证书颁发机构并不意味着不存在Cloudflare。"
+  },
+  "checkHeaders": {
+    "message": "HTTP标头"
+  },
+  "checkConnection": {
+    "message": "主连接IP"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA和NS"
+  },
+  "checkCertificate": {
+    "message": "TLS证书"
+  },
+  "statusPending": {
+    "message": "正在检查"
+  },
+  "statusNotDetected": {
+    "message": "未检测到"
+  },
+  "statusUnavailable": {
+    "message": "无数据"
+  },
+  "statusUnsupported": {
+    "message": "不可用"
+  },
+  "statusNotApplicable": {
+    "message": "不适用"
+  },
+  "insecureStatus": {
+    "message": "不安全连接"
+  },
+  "insecureStatusDetail": {
+    "message": "检测到Cloudflare——根据所选威胁模型，该中介被视为已遭入侵。"
+  },
+  "noCloudflareStatus": {
+    "message": "未检测到Cloudflare迹象"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "所有可用检查均未发现匹配项。"
+  },
+  "noDataStatus": {
+    "message": "无数据"
+  },
+  "noDataStatusDetail": {
+    "message": "重新加载普通HTTP(S)页面以执行检查。"
+  },
+  "updated": {
+    "message": "更新时间：$1"
+  },
+  "actionInsecureTitle": {
+    "message": "不安全连接：检测到Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "未检测到Cloudflare迹象"
+  },
+  "connectionEvidence": {
+    "message": "主连接IP"
+  },
+  "headersFound": {
+    "message": "找到特征标头"
+  },
+  "headersNotFound": {
+    "message": "未找到特征标头"
+  },
+  "ipUnavailable": {
+    "message": "浏览器未提供IP地址"
+  },
+  "dnsPending": {
+    "message": "正在通过Google DNS-over-HTTPS请求A/AAAA和NS记录"
+  },
+  "certificatePending": {
+    "message": "正在检查证书链"
+  },
+  "tlsNotUsed": {
+    "message": "未使用TLS"
+  },
+  "securityInfoMissing": {
+    "message": "浏览器未返回此连接的securityInfo"
+  },
+  "securityInfoRejected": {
+    "message": "浏览器拒绝了securityInfo：$1"
+  },
+  "chromium144Required": {
+    "message": "此检查需要Chromium 144或更高版本"
+  },
+  "responseProcessingError": {
+    "message": "响应处理错误：$1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS：HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "未返回A/AAAA或NS记录"
+  },
+  "tlsInfoMissing": {
+    "message": "浏览器未返回TLS连接信息"
+  },
+  "certificateChainMissing": {
+    "message": "证书链不可用"
+  },
+  "tlsSubject": {
+    "message": "TLS主题"
+  },
+  "tlsIssuer": {
+    "message": "TLS颁发者"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

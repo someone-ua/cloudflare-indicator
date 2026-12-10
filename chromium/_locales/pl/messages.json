@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Oznacza Cloudflare jako niezaufanego pośrednika na podstawie nagłówków HTTP, adresów IP, DNS i certyfikatów, jeśli przeglądarka to obsługuje."
+  },
+  "currentTab": {
+    "message": "Bieżąca karta"
+  },
+  "checking": {
+    "message": "Sprawdzanie…"
+  },
+  "waitingResults": {
+    "message": "Oczekiwanie na wyniki dostępnych sprawdzeń."
+  },
+  "warningTitle": {
+    "message": "Połączenie uznawane za niebezpieczne"
+  },
+  "warningBody": {
+    "message": "To rozszerzenie stosuje wybrany model zagrożeń: Cloudflare jest uznawane za skompromitowanego pośrednika. Ponieważ Cloudflare kończy połączenie TLS witryny, połączenie nie jest end-to-end między użytkownikiem a źródłem."
+  },
+  "warningAdvice": {
+    "message": "Przyjmij, że Cloudflare może mieć dostęp do przesyłanych danych. Jeśli jest to nieakceptowalne, nie korzystaj z witryny."
+  },
+  "warningModel": {
+    "message": "To jest wybrany model zagrożeń, a nie techniczne potwierdzenie kompromitacji konkretnego serwera."
+  },
+  "checksTitle": {
+    "message": "Wyniki sprawdzeń"
+  },
+  "evidenceTitle": {
+    "message": "Wykryte wskaźniki"
+  },
+  "dnsLimitation": {
+    "message": "Rekordy DNS A/AAAA i NS są pobierane przez Google DNS-over-HTTPS; odpowiedź może różnić się od DNS przeglądarki. Adres IP głównego połączenia dostarcza przeglądarka. Wynik negatywny nie gwarantuje braku Cloudflare."
+  },
+  "certificateLimitation": {
+    "message": "Firefox pokazuje certyfikat rzeczywistego połączenia TLS. W Chromium obsługa securityInfo zależy od implementacji przeglądarki; jeśli jest niedostępna, pozostałe sprawdzenia są kontynuowane. Wyszukiwane są tylko wyraźne wzmianki o Cloudflare w Subject/Issuer: zewnętrzny urząd certyfikacji nie oznacza braku Cloudflare."
+  },
+  "checkHeaders": {
+    "message": "Nagłówki HTTP"
+  },
+  "checkConnection": {
+    "message": "IP głównego połączenia"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA i NS"
+  },
+  "checkCertificate": {
+    "message": "Certyfikat TLS"
+  },
+  "statusPending": {
+    "message": "Sprawdzanie"
+  },
+  "statusNotDetected": {
+    "message": "Nie wykryto"
+  },
+  "statusUnavailable": {
+    "message": "Brak danych"
+  },
+  "statusUnsupported": {
+    "message": "Niedostępne"
+  },
+  "statusNotApplicable": {
+    "message": "Nie dotyczy"
+  },
+  "insecureStatus": {
+    "message": "Niebezpieczne połączenie"
+  },
+  "insecureStatusDetail": {
+    "message": "Wykryto Cloudflare — zgodnie z wybranym modelem zagrożeń pośrednik jest uznawany za skompromitowanego."
+  },
+  "noCloudflareStatus": {
+    "message": "Nie wykryto wskaźników Cloudflare"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Żadne dostępne sprawdzenie nie dało dopasowania."
+  },
+  "noDataStatus": {
+    "message": "Brak danych"
+  },
+  "noDataStatusDetail": {
+    "message": "Odśwież zwykłą stronę HTTP(S), aby wykonać sprawdzenie."
+  },
+  "updated": {
+    "message": "Zaktualizowano: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Niebezpieczne połączenie: wykryto Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Nie wykryto wskaźników Cloudflare"
+  },
+  "connectionEvidence": {
+    "message": "IP głównego połączenia"
+  },
+  "headersFound": {
+    "message": "Znaleziono charakterystyczne nagłówki"
+  },
+  "headersNotFound": {
+    "message": "Nie znaleziono charakterystycznych nagłówków"
+  },
+  "ipUnavailable": {
+    "message": "Przeglądarka nie podała adresu IP"
+  },
+  "dnsPending": {
+    "message": "Pobieranie rekordów A/AAAA i NS przez Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Sprawdzanie łańcucha certyfikatów"
+  },
+  "tlsNotUsed": {
+    "message": "TLS nie jest używany"
+  },
+  "securityInfoMissing": {
+    "message": "Przeglądarka nie zwróciła securityInfo dla tego połączenia"
+  },
+  "securityInfoRejected": {
+    "message": "Przeglądarka odrzuciła securityInfo: $1"
+  },
+  "chromium144Required": {
+    "message": "Do tego sprawdzenia wymagany jest Chromium 144 lub nowszy"
+  },
+  "responseProcessingError": {
+    "message": "Błąd przetwarzania odpowiedzi: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "Nie zwrócono rekordów A/AAAA ani NS"
+  },
+  "tlsInfoMissing": {
+    "message": "Przeglądarka nie zwróciła informacji o połączeniu TLS"
+  },
+  "certificateChainMissing": {
+    "message": "Łańcuch certyfikatów jest niedostępny"
+  },
+  "tlsSubject": {
+    "message": "Subject TLS"
+  },
+  "tlsIssuer": {
+    "message": "Issuer TLS"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloudflare Indicator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img id="status-icon" src="icons/icon48.png" alt="" width="40" height="40">
+      <div>
+        <h1 data-i18n="extensionName">Cloudflare Indicator</h1>
+        <p id="hostname" class="hostname" data-i18n="currentTab">Current tab</p>
+      </div>
+    </header>
+
+    <section id="status" class="status loading" aria-live="polite">
+      <strong id="status-title" data-i18n="checking">Checking…</strong>
+      <p id="status-text" data-i18n="waitingResults">Waiting for available checks.</p>
+    </section>
+
+    <section id="warning" class="warning" hidden>
+      <h2 data-i18n="warningTitle">Connection considered insecure</h2>
+      <p data-i18n="warningBody"></p>
+      <p><strong data-i18n="warningAdvice"></strong></p>
+      <p data-i18n="warningModel"></p>
+    </section>
+
+    <section id="checks-section" hidden>
+      <h2 data-i18n="checksTitle">Check results</h2>
+      <div id="checks"></div>
+    </section>
+
+    <section id="evidence-section" hidden>
+      <h2 data-i18n="evidenceTitle">Detected indicators</h2>
+      <ul id="evidence"></ul>
+    </section>
+
+    <p class="limitation" data-i18n="dnsLimitation"></p>
+    <p class="limitation" data-i18n="certificateLimitation"></p>
+    <p id="updated" class="updated"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

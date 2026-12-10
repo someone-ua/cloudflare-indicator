@@ -1,0 +1,149 @@
+{
+  "extensionName": {
+    "message": "Cloudflare Indicator"
+  },
+  "extensionDescription": {
+    "message": "Позначає Cloudflare як ненадійного посередника за HTTP-заголовками, IP-адресами, DNS і сертифікатами, якщо браузер це підтримує."
+  },
+  "currentTab": {
+    "message": "Поточна вкладка"
+  },
+  "checking": {
+    "message": "Перевірка…"
+  },
+  "waitingResults": {
+    "message": "Очікування результатів доступних перевірок."
+  },
+  "warningTitle": {
+    "message": "З’єднання вважається ненадійним"
+  },
+  "warningBody": {
+    "message": "Розширення використовує обрану модель загроз: Cloudflare вважається скомпрометованим посередником. Оскільки Cloudflare завершує TLS-з’єднання сайту, з’єднання не є наскрізним між вами та джерелом."
+  },
+  "warningAdvice": {
+    "message": "Вважайте, що Cloudflare може отримати доступ до переданих даних. Якщо це неприйнятно, не користуйтеся сайтом."
+  },
+  "warningModel": {
+    "message": "Це обрана модель загроз, а не технічне підтвердження злому конкретного сервера."
+  },
+  "checksTitle": {
+    "message": "Результати перевірок"
+  },
+  "evidenceTitle": {
+    "message": "Виявлені ознаки"
+  },
+  "dnsLimitation": {
+    "message": "Записи DNS A/AAAA і NS запитуються через Google DNS-over-HTTPS; відповідь може відрізнятися від DNS браузера. IP основного з’єднання надає браузер. Від’ємний результат не гарантує відсутність Cloudflare."
+  },
+  "certificateLimitation": {
+    "message": "Firefox показує сертифікат реального TLS-з’єднання. У Chromium підтримка securityInfo залежить від реалізації браузера; якщо даних немає, інші перевірки продовжуються. Шукаються лише явні згадки Cloudflare в Subject/Issuer: сторонній центр сертифікації не означає відсутність Cloudflare."
+  },
+  "checkHeaders": {
+    "message": "HTTP-заголовки"
+  },
+  "checkConnection": {
+    "message": "IP основного з’єднання"
+  },
+  "checkDns": {
+    "message": "DNS A/AAAA і NS"
+  },
+  "checkCertificate": {
+    "message": "TLS-сертифікат"
+  },
+  "statusPending": {
+    "message": "Перевіряється"
+  },
+  "statusNotDetected": {
+    "message": "Не виявлено"
+  },
+  "statusUnavailable": {
+    "message": "Немає даних"
+  },
+  "statusUnsupported": {
+    "message": "Недоступно"
+  },
+  "statusNotApplicable": {
+    "message": "Не застосовно"
+  },
+  "insecureStatus": {
+    "message": "Ненадійне з’єднання"
+  },
+  "insecureStatusDetail": {
+    "message": "Виявлено Cloudflare — за обраною моделлю загроз посередник вважається скомпрометованим."
+  },
+  "noCloudflareStatus": {
+    "message": "Ознак Cloudflare не виявлено"
+  },
+  "noCloudflareStatusDetail": {
+    "message": "Жодна доступна перевірка не дала збігу."
+  },
+  "noDataStatus": {
+    "message": "Немає даних"
+  },
+  "noDataStatusDetail": {
+    "message": "Перезавантажте звичайну HTTP(S)-сторінку, щоб виконати перевірку."
+  },
+  "updated": {
+    "message": "Оновлено: $1"
+  },
+  "actionInsecureTitle": {
+    "message": "Ненадійне з’єднання: виявлено Cloudflare"
+  },
+  "actionNoCloudflareTitle": {
+    "message": "Ознак Cloudflare не виявлено"
+  },
+  "connectionEvidence": {
+    "message": "IP основного з’єднання"
+  },
+  "headersFound": {
+    "message": "Характерні заголовки знайдено"
+  },
+  "headersNotFound": {
+    "message": "Характерних заголовків немає"
+  },
+  "ipUnavailable": {
+    "message": "Браузер не повідомив IP-адресу"
+  },
+  "dnsPending": {
+    "message": "Запит записів A/AAAA і NS через Google DNS-over-HTTPS"
+  },
+  "certificatePending": {
+    "message": "Перевірка ланцюжка сертифікатів"
+  },
+  "tlsNotUsed": {
+    "message": "TLS не використовується"
+  },
+  "securityInfoMissing": {
+    "message": "Браузер не повернув securityInfo для цього з’єднання"
+  },
+  "securityInfoRejected": {
+    "message": "Браузер відхилив securityInfo: $1"
+  },
+  "chromium144Required": {
+    "message": "Для цієї перевірки потрібен Chromium 144+"
+  },
+  "responseProcessingError": {
+    "message": "Помилка обробки відповіді: $1"
+  },
+  "dnsHttpError": {
+    "message": "DNS-over-HTTPS: HTTP $1"
+  },
+  "dnsRecordsMissing": {
+    "message": "Записи A/AAAA і NS не повернуто"
+  },
+  "tlsInfoMissing": {
+    "message": "Браузер не повернув відомості про TLS-з’єднання"
+  },
+  "certificateChainMissing": {
+    "message": "Ланцюжок сертифікатів недоступний"
+  },
+  "tlsSubject": {
+    "message": "Subject TLS"
+  },
+  "tlsIssuer": {
+    "message": "Issuer TLS"
+  },
+  "certificateDetails": {
+    "message": "Subject: $1 | Issuer: $2"
+  }
+}
