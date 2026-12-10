@@ -55,6 +55,8 @@ The extension does **not** request `debugger`, `notifications`, or native messag
 
 ## Privacy
 
+Read the full [Privacy Policy](PRIVACY.md).
+
 - Detection and result processing run locally in the extension.
 - DNS A/AAAA and NS queries are sent to **Google DNS-over-HTTPS**. Google can see the queried hostnames.
 - No analytics, tracking, or third-party certificate lookup service is used.
@@ -96,3 +98,8 @@ dist/
 ```
 
 Shared implementation files are kept identical between browsers. Browser-specific manifests select the appropriate background mode and certificate capabilities.
+
+
+## Store publication
+
+The `store/` directory contains the canonical English listing, localized listings, reviewer notes, disclosure guidance, a submission checklist, and store screenshots. The public privacy policy is in [PRIVACY.md](PRIVACY.md), and the project is available under the [MIT License](LICENSE).
